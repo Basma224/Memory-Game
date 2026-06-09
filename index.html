@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Memory Game</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Matching Cards</h1>
+        <div class="info">
+            <p>Moves: <span id="moves">0</span></p>
+            <button id="restartBtn">Restart</button>
+        </div>
+        <div class="game-board" id="gameBoard"></div>
+
+    </div>
+    <div id="winModal" class="modal">
+
+        <div class="modal-content">
+
+            <div class="checkmark">
+                ✅
+            </div>
+
+            <h2>Congratulations! You Won!</h2>
+
+            <p>
+                With <span id="finalMoves">0</span> Moves
+            </p>
+
+            <button id="playAgain">
+                Play Again!
+            </button>
+
+        </div>
+
+    </div>
+    <script src="script.js"></script>
+</body>
+
+</html>
